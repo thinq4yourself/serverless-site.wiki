@@ -6,7 +6,7 @@ A fork of the OG with a slight update to the homepage :)
 
 1. `Fresh` design applied to the homepage - including new images, icons, and styles! 
   - Fresh from the new [Sketch design guide](https://user-images.githubusercontent.com/147231/40812884-f982c49c-64ec-11e8-8b4b-d62c1db4c6e2.jpg)
-2. `Insanely` beautiful and responsive sales & marketing funnel ala [Intercom](https://www.intercom.com/)
+2. `Insanely` beautiful and responsive sales & marketing funnel ala [Intercom](https://app.intercom.io/a/apps/ipou6mlx/)
 3. `Usability friendly` transition times on hover and elements that that take clicks
 4. `Instrumented` the following analytics for custom visitor & user profile enrichment:
   - [Segment](https://app.segment.com/serverless-tacos/sources/javascript/overview) JS source integrated with:
