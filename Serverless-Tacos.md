@@ -3,7 +3,7 @@
 >
 > Visit Site: https://serverless-tacos.netlify.com/
 >
-> Branch: [`home-redesign`](https://github.com/thinq4yourself/serverless-site/tree/home-redesign)
+> Branch: [`home-redesign`](https://github.com/thinq4yourself/serverless-site/tree/home-redesign) _([commit log](https://github.com/thinq4yourself/serverless-site/commits/home-redesign))_
 
 A fork of the OG with a slight update to the homepage :)
 
