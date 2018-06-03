@@ -1,7 +1,9 @@
 ## Welcome to the Serverless onsite project
 > By Joel Serino
-
+>
 > Visit Site: https://serverless-tacos.netlify.com/
+>
+> Branch: [`home-redesign`](https://github.com/thinq4yourself/serverless-site/tree/home-redesign)
 
 A fork of the OG with a slight update to the homepage :)
 
