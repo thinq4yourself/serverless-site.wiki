@@ -38,13 +38,15 @@ Heat Maps show you EXACTLY where people are clicking on the site. With this info
 ![](https://user-images.githubusercontent.com/147231/40890016-9bebed4c-6724-11e8-8028-e2e33f8371be.png)
 
 ### Hero & CTA section clicks
-![](https://user-images.githubusercontent.com/147231/40890025-a7ab26f2-6724-11e8-9180-37ceee90cc76.png)
+![](https://user-images.githubusercontent.com/147231/40890391-163ffc78-672a-11e8-84c4-a6920ee0cc49.png)
 
 ### Feature CTA clicks
-![](https://user-images.githubusercontent.com/147231/40890024-a42397a8-6724-11e8-89b5-f833f467ac0d.png)
+![](https://user-images.githubusercontent.com/147231/40890392-172eddb6-672a-11e8-93c2-d0fc09a61109.png)
 
 ### Footer & Signup clicks
-![](https://user-images.githubusercontent.com/147231/40890021-a2522124-6724-11e8-840a-bfab22aae23d.png)
+![](https://user-images.githubusercontent.com/147231/40890390-150773fe-672a-11e8-93e8-52470c14c574.png)
+
+---
 
 ### Content Analytics
 If you have a blog, you probably think your visitors read your blog posts all the way through. In actuality, you have NO idea how much of your content people are actually reading. With Content Analytics, you can see exactly where your readers stop reading.
@@ -57,6 +59,8 @@ If you are unfamiliar with content analytics, it uses color theory to display de
 > Click image to open video
 
 [![](https://user-images.githubusercontent.com/147231/40890027-b2d89f14-6724-11e8-8810-e15442e992a0.png)](https://d.pr/free/v/M0Yzlv)
+
+---
 
 ## Intercom
 ### Team Configuration
