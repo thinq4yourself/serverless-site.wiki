@@ -5,7 +5,8 @@
 >
 > Branch: [`home-redesign`](https://github.com/thinq4yourself/serverless-site/tree/home-redesign) _([commit log](https://github.com/thinq4yourself/serverless-site/commits/home-redesign))_
 
-A fork of the OG with a slight update to the homepage :)
+#### A fork of the OG with a slight update to the homepage :)
+Try it on web or mobile  🖥️ 📱
 
 ### What will we see?
 
