@@ -1,4 +1,6 @@
-## Welcome to the serverless-tacos wiki!
+## Welcome to the Serverless onsite project
+> By Joel Serino
+
 > Visit Site: https://serverless-tacos.netlify.com/
 
 A fork of the OG with a slight update to the homepage :)
@@ -52,6 +54,28 @@ If you are unfamiliar with content analytics, it uses color theory to display de
 > Click image to open video
 
 [![](https://user-images.githubusercontent.com/147231/40890027-b2d89f14-6724-11e8-8810-e15442e992a0.png)](https://d.pr/free/v/M0Yzlv)
+
+## Intercom
+### Team Configuration
+Easy routing of automated messaging based on team assignment of user status. 
+![](https://user-images.githubusercontent.com/147231/40890201-23022e3e-6727-11e8-87a9-6cfe73070fb0.png)
+
+### Operator
+Automate "live" conversations
+![](https://user-images.githubusercontent.com/147231/40890203-245345f2-6727-11e8-9198-7ccde67dabbd.png)
+
+### Campaign 
+A sample campaign for homepage message with audience rules
+![](https://user-images.githubusercontent.com/147231/40890200-1ff3572c-6727-11e8-8b64-297799fbea54.png)
+
+### Conversations with people
+Email, messenger (online) on on mobile - inbound and outbound sales, marketing & customer success is about conversations
+![](https://user-images.githubusercontent.com/147231/40890196-16394e62-6727-11e8-9794-47e91de92dab.png)
+
+### Visitor profile enrichment
+Segmenting visitors just got a hole lot easier
+![](https://user-images.githubusercontent.com/147231/40890224-883017d0-6727-11e8-867a-f2b46e606596.png)
+
 ---
 
 ## Q&A
