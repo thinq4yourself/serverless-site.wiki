@@ -1,4 +1,5 @@
 ## Welcome to the serverless-tacos wiki!
+> Visit Site: https://serverless-tacos.netlify.com/
 
 A fork of the OG with a slight update to the homepage :)
 
@@ -18,5 +19,39 @@ A fork of the OG with a slight update to the homepage :)
 6. `Dev Styleguide` kept consistent and all new pages, fragments, components, and utils are kept pristine from current components. 
 7. `Much, much` fun was had. 
 8. 🙏 you for everything. 
+
+---
+
+# Screenshots of tools used
+Since we didn't get to hook directly into existing analytics & tracking suites - some alternative and potentially interesting tools for the site were used. This section has a collection of screenshots of these tools. 
+
+## Heat Mapping user interactions
+Heat Maps show you EXACTLY where people are clicking on the site. With this information, we can then improve our pages to show our visitors what they want to see.
+> [Learn more](https://help.sumo.com/hc/en-us/articles/218426757)
+
+### Top elements in-page
+![](https://user-images.githubusercontent.com/147231/40890016-9bebed4c-6724-11e8-8028-e2e33f8371be.png)
+
+### Hero & CTA section clicks
+![](https://user-images.githubusercontent.com/147231/40890025-a7ab26f2-6724-11e8-9180-37ceee90cc76.png)
+
+### Feature CTA clicks
+![](https://user-images.githubusercontent.com/147231/40890024-a42397a8-6724-11e8-89b5-f833f467ac0d.png)
+
+### Footer & Signup clicks
+![](https://user-images.githubusercontent.com/147231/40890021-a2522124-6724-11e8-840a-bfab22aae23d.png)
+
+### Content Analytics
+If you have a blog, you probably think your visitors read your blog posts all the way through. In actuality, you have NO idea how much of your content people are actually reading. With Content Analytics, you can see exactly where your readers stop reading.
+
+> [Learn more](https://help.sumo.com/hc/en-us/articles/218426777)
+
+### Short video of content analytics on homepage
+If you are unfamiliar with content analytics, it uses color theory to display density of read areas vs unread areas. Red is most often read, green is sometimes read, and blue is hardly ever or not read at all. 
+
+> Click image to open video
+
+[![](https://user-images.githubusercontent.com/147231/40890027-b2d89f14-6724-11e8-8810-e15442e992a0.png)](https://d.pr/free/v/M0Yzlv)
+---
 
 ## Q&A
