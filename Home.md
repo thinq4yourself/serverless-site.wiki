@@ -80,7 +80,7 @@ Email, messenger (online) on on mobile - inbound and outbound sales, marketing &
 ![](https://user-images.githubusercontent.com/147231/40890196-16394e62-6727-11e8-9794-47e91de92dab.png)
 
 ### Visitor profile enrichment
-Segmenting visitors just got a hole lot easier
+Segmenting visitors just got a whole lot easier
 ![](https://user-images.githubusercontent.com/147231/40890224-883017d0-6727-11e8-867a-f2b46e606596.png)
 
 ---
