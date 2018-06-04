@@ -30,6 +30,10 @@ Try it on web or mobile  🖥️ 📱
 # Screenshots of tools used
 Since we didn't get to hook directly into existing analytics & tracking suites - some alternative and potentially interesting tools for the site were used. This section has a collection of screenshots of these tools. 
 
+## Dashboard reporting
+Simple dashboard report displaying several metrics on the Onsite Campaign. 
+![](https://user-images.githubusercontent.com/147231/40895092-438a2810-6762-11e8-9484-b40df7ef4251.jpeg)
+
 ## Heat Mapping user interactions
 Heat Maps show you EXACTLY where people are clicking on the site. With this information, we can then improve our pages to show our visitors what they want to see.
 > [Learn more](https://help.sumo.com/hc/en-us/articles/218426757)
